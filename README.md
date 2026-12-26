@@ -42,9 +42,9 @@ record is reopened and compared with what was agreed. English and Ukrainian.
 
 ### [Outbound Lead Engine](https://github.com/LeonidShamarin/outbound-lead-engine) · [live](https://outbound-lead-engine.vercel.app)
 A lead generation pipeline on synthetic data: enrichment that asks the cheapest
-provider first, scoring, LLM emails with validation, signed webhooks. The original
-kill switch rule paused **82.9%** of good hypotheses; the new one pauses 7.6%, at the
-price of a larger sample. 29 of 30 emails valid on the first answer, $0.38 per 1000.
+provider first, scoring, LLM emails with validation, signed webhooks. In a
+simulation the original kill switch paused **82.9%** of hypotheses that worked twice as
+well as its own threshold; the new one pauses 7.6%, at the price of a larger sample. 29 of 30 emails valid on the first answer, $0.38 per 1000.
 
 ### [Ad Watch](https://github.com/LeonidShamarin/ad-watch) · [live](https://ad-watch-six.vercel.app)
 A daily watchdog for Meta Ads and Google Ads. It sends problems to Telegram and
