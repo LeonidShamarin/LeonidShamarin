@@ -7,7 +7,7 @@ Full-stack developer with an AI focus.
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A7B70)](https://portfolio-shamarin-leonid.vercel.app/)
 [![Location](https://img.shields.io/badge/Location-Lviv,_Ukraine-green)](https://www.google.com/maps/place/Lviv)
 [![Email](https://img.shields.io/badge/Email-leonideko1@gmail.com-red)](mailto:leonideko1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/leonid-shamarin-749649272/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/leonid-shamarin/)
 
 ---
 
@@ -160,7 +160,7 @@ procurement, budgeting, client communication.
 ## 📫 Let's connect
 
 - **Email**: [leonideko1@gmail.com](mailto:leonideko1@gmail.com)
-- **LinkedIn**: [Leonid Shamarin](https://www.linkedin.com/in/leonid-shamarin-749649272/)
+- **LinkedIn**: [Leonid Shamarin](https://www.linkedin.com/in/leonid-shamarin/)
 - **Portfolio**: [portfolio-shamarin-leonid.vercel.app](https://portfolio-shamarin-leonid.vercel.app/)
 
 Open to automation, integration and AI engineering work.
