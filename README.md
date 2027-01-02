@@ -1,3 +1,5 @@
+**English** | [Українська](README.uk.md)
+
 # Hi, I'm Leonid Shamarin 👋
 
 **AI Automation Engineer (n8n / JavaScript / Python)**: ERP/CRM and marketplace integrations.
